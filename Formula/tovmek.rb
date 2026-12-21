@@ -1,26 +1,26 @@
 class Tovmek < Formula
   desc "Fast, zero-LLM, deterministic structural diff analyzer"
   homepage "https://github.com/a209m/Tovmek"
-  version "0.1.1"
+  version "0.1.2"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/a209m/Tovmek/releases/download/v#{version}/tovmek-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "4cf8068d82bbb4da5239f64df339e0402142124b1c0f86109a7fcb3e43c3deeb"
+      sha256 "d53a8133b5b42c92164b0a431d308292ad7ce58af9883c274df8d31eafdc80fd"
     else
       url "https://github.com/a209m/Tovmek/releases/download/v#{version}/tovmek-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "9db066d02c4fd03e5f29b3bbc86e9671388039b1dd03b17230a1a1149bbe08ca"
+      sha256 "31b0e9629ad3c06029c7ba7c38d97a3bdf1712b021e23ed326e27b0922792515"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/a209m/Tovmek/releases/download/v#{version}/tovmek-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8d3eae35fb9e68678bd815619e387f337c5411ee59b79f6527fd644489e6dcd3"
+      sha256 "4167dcad056847733e768398223051a3743e6b86705bb245afdc44ee75375ffa"
     else
       url "https://github.com/a209m/Tovmek/releases/download/v#{version}/tovmek-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "79f74f1a7c04d15b5e52c3d602715bd6a3dc9e7c825fc949fc20d16125263ba7"
+      sha256 "d261b8733fbfb9217ea83d8e9a9f31cfef7abe6db943b2b8dc944b7439cb34b2"
     end
   end
 
